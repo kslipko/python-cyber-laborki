@@ -1,0 +1,6 @@
+deny: równoważne we wszystkich 4 kombinacjach
+allow: równoważne we wszystkich 8 kombinacjach
+block: równoważne we wszystkich 8 kombinacjach
+alert: równoważne we wszystkich 8 kombinacjach
+warning: równoważne we wszystkich 8 kombinacjach
+colleague_deny: RÓŻNE w 2 z 4 kombinacji: (True, False), (False, True)

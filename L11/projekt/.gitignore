@@ -1,0 +1,4 @@
+__pycache__/
+.checker_attempts.json
+reports/
+data/memory.*

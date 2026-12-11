@@ -1,0 +1,35 @@
+test_categories (test_l08.Task1.test_categories) ... ok
+test_counts (test_l08.Task2.test_counts) ... ok
+test_table (test_l08.Task2.test_table) ... ok
+test_uses_match (test_l08.Task2.test_uses_match) ... ok
+test_equivalent (test_l08.Task3.test_equivalent) ... ok
+test_form (test_l08.Task3.test_form) ... ok
+test_warning_each_variable_once (test_l08.Task3.test_warning_each_variable_once) ... ok
+test_description (test_l08.Task4.test_description) ... ok
+test_diffs (test_l08.Task4.test_diffs) ... ok
+test_inspect (test_l08.Task4.test_inspect) ... ok
+test_deep_tree (test_l08.Task5.test_deep_tree) ... ok
+test_open_dirs (test_l08.Task5.test_open_dirs) ... ok
+test_recursive_no_walk (test_l08.Task5.test_recursive_no_walk) ... ok
+test_report (test_l08.Task5.test_report) ... ok
+test_search (test_l08.Task5.test_search) ... ok
+test_add (test_l08.Task6.test_add) ... ok
+test_counts (test_l08.Task6.test_counts) ... ok
+test_insertion (test_l08.Task7.test_insertion) ... ~/solutions/L08/tests/test_l08.py:169: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/two_servers.log' mode='r' encoding='utf-8'>
+  rows = open("data/two_servers.log", encoding="utf-8").read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+~/solutions/L08/tests/test_l08.py:173: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/two_servers.log' mode='r' encoding='UTF-8'>
+  self.assertEqual(rows, open("data/two_servers.log").read().splitlines())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_key (test_l08.Task7.test_key) ... ok
+test_stable (test_l08.Task7.test_stable) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.101s
+
+OK
+doctest task1_chain: OK
+doctest task2_patterns: OK
+doctest task4_equivalence: OK
+doctest task7_sorting: OK

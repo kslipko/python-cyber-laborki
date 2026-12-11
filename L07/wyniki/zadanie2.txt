@@ -1,0 +1,24 @@
+$ python3 task2_port.py < porty.txt   (dane bez pustego wiersza na końcu)
+> 22
+>  80 
+> 8080
+> abc
+> 70000
+> 0
+> ²
+> ١٢
+> 4_43
+> -22
+> +22
+--- wynik:
+port 22: ssh
+port 80: http
+port 8080: usługa nieznana
+błąd: "abc" nie jest liczbą
+błąd: port 70000 poza zakresem od 1 do 65535
+błąd: port 0 poza zakresem od 1 do 65535
+błąd: "²" nie jest liczbą
+błąd: "١٢" nie jest liczbą
+błąd: "4_43" nie jest liczbą
+błąd: "-22" nie jest liczbą
+błąd: "+22" nie jest liczbą

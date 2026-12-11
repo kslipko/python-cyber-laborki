@@ -1,0 +1,9 @@
+{
+  "secrets": [
+    "*.key",
+    ".env",
+    "*.pem",
+    "id_rsa*",
+    "*.kdbx"
+  ]
+}

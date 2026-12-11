@@ -1,0 +1,74 @@
+
+=== d60e9b2 .gitignore i README
+
+ .gitignore | 4 ++++
+ README.md  | 7 +++++++
+ 2 files changed, 11 insertions(+)
+
+=== 6132ed4 testy events według dokumentacji, ocena testów AI (karta E, F, G)
+
+ card_L11.txt            | 55 +++++++++++++++++++++++++++++
+ test_events.py          | 93 +++++++++++++++++++++++++++++++++++++++++++++++++
+ tools/mutacje_events.py | 70 +++++++++++++++++++++++++++++++++++++
+ 3 files changed, 218 insertions(+)
+
+=== d93674c poprawka: JSON zamiast eval i pickle, nosec z uzasadnieniem, usunięty PyYAML (zielony)
+
+ reports.py       | 45 ++++++++++++++++++++++++++++++---------------
+ requirements.txt |  2 +-
+ 2 files changed, 31 insertions(+), 16 deletions(-)
+
+=== 7231956 test: ustawienia i pamięć nie wykonują kodu (czerwony)
+
+ test_reports.py | 45 +++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 45 insertions(+)
+
+=== a0be0b7 poprawka: próg alarmu 1–1000, błąd zamiast śladu wywołania (zielony)
+
+ reports.py | 20 +++++++++++++++++---
+ 1 file changed, 17 insertions(+), 3 deletions(-)
+
+=== 639b394 test: zakres progu alarmu (czerwony)
+
+ test_reports.py | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+=== 1a010a2 poprawka: token z A34_TOKEN zamiast w kodzie (zielony)
+
+ reports.py | 13 ++++++++++---
+ 1 file changed, 10 insertions(+), 3 deletions(-)
+
+=== 5f3bff3 test: token ze zmiennej środowiskowej (czerwony)
+
+ test_reports.py | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+=== 504da8f poprawka: report_path nie wychodzi poza katalog raportów (zielony)
+
+ reports.py      | 13 +++++++++++--
+ test_reports.py | 15 +++++++++++++++
+ 2 files changed, 26 insertions(+), 2 deletions(-)
+
+=== 8f7ee2e test: przejście ścieżki (czerwony)
+
+ test_reports.py | 18 ++++++++++++++++++
+ 1 file changed, 18 insertions(+)
+
+=== a225884 karta: przegląd ręczny
+
+ card_L11.txt | 25 ++++++++++++++++++++++---
+ 1 file changed, 22 insertions(+), 3 deletions(-)
+
+=== c23399f stan przekazany do przeglądu
+
+ analysis.py                | 147 +++++++++++++++++++++++++++++++++++++++++
+ card_L11.txt               |   9 +++
+ data/auth_l11.log          |  32 +++++++++
+ data/reports_for_review.py | 130 ++++++++++++++++++++++++++++++++++++
+ data/settings.txt          |   1 +
+ events.py                  | 160 +++++++++++++++++++++++++++++++++++++++++++++
+ log.py                     |  80 +++++++++++++++++++++++
+ reports.py                 | 130 ++++++++++++++++++++++++++++++++++++
+ requirements.txt           |   1 +
+ test_from_ai.py            |  47 +++++++++++++
+ 10 files changed, 737 insertions(+)

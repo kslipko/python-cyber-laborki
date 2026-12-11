@@ -1,0 +1,64 @@
+Trying:
+    e = create(("Sep 12 08:41:57", "nieistniejace konto", "test",
+                "198.51.100.23"))
+Expecting nothing
+ok
+Trying:
+    e.description()
+Expecting:
+    'Sep 12 08:41:57 198.51.100.23 InvalidUserLogin (waga 5) user=test'
+ok
+Trying:
+    e = Event("Sep 12 08:14:22", "10.0.0.55")
+Expecting nothing
+ok
+Trying:
+    e.description()
+Expecting:
+    'Sep 12 08:14:22 10.0.0.55 Event (waga 1)'
+ok
+Trying:
+    e.timestamp = "Sep 12 09:00:00"
+Expecting:
+    Traceback (most recent call last):
+    ...
+    AttributeError: property 'timestamp' of 'Event' object has no setter
+ok
+Trying:
+    Event("Sep 30 23:59:59", "a") < Event("Oct  1 00:00:00", "a")
+Expecting:
+    True
+ok
+Trying:
+    FailedLogin("Sep 12 08:14:22", "10.0.0.55", "admin").description()
+Expecting:
+    'Sep 12 08:14:22 10.0.0.55 FailedLogin (waga 3) user=admin'
+ok
+Trying:
+    create(("Sep 12 12:01:02", "udane logowanie", "admin",
+            "203.0.113.77")).description()
+Expecting:
+    'Sep 12 12:01:02 203.0.113.77 AcceptedLogin (waga 1) user=admin'
+ok
+12 items had no tests:
+    events.AcceptedLogin
+    events.Event.__init__
+    events.Event._key
+    events.Event.address
+    events.Event.timestamp
+    events.FailedLogin
+    events.InvalidUserLogin
+    events.LoginEvent
+    events.LoginEvent.__init__
+    events.LoginEvent.description
+    events.LoginEvent.user
+    events.from_file
+5 items passed all tests:
+   2 tests in events
+   3 tests in events.Event
+   1 test in events.Event.__lt__
+   1 test in events.Event.description
+   1 test in events.create
+8 tests in 17 items.
+8 passed.
+Test passed.

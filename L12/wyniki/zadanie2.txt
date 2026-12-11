@@ -1,0 +1,16 @@
+Udane logowania po serii nieudanych prób (próg 5, okno 30 min):
+     address         user           timestamp  attempts               first
+192.168.4.17 nauczyciel07 2026-11-10 08:09:31         6 2026-11-10 08:05:12
+203.0.113.77       backup 2026-11-12 02:47:44        14 2026-11-12 02:31:05
+To samo z danymi zapory z godziny przed logowaniem:
+     address         user           timestamp  attempts               first  connections  ports
+192.168.4.17 nauczyciel07 2026-11-10 08:09:31         6 2026-11-10 08:05:12            0      0
+203.0.113.77       backup 2026-11-12 02:47:44        14 2026-11-12 02:31:05          165    150
+Ranking nieudanych prób: 225 adresów, najwięcej 400 z jednego adresu;
+203.0.113.77: 14 prób na 4 konta, udane logowanie: True; adresów z większą liczbą prób: 200
+próg 5: ['192.168.4.17', '203.0.113.77']
+próg 6: ['192.168.4.17', '203.0.113.77']
+próg 7: ['203.0.113.77']
+próg 8: ['203.0.113.77']
+próg 9: ['203.0.113.77']
+próg 10: ['203.0.113.77']

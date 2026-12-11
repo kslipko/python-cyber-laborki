@@ -1,0 +1,32 @@
+$ bash -c 'ulimit -n 1024; python3 task2_monitor.py w4'
+minuta 1: otwartych plików 5
+minuta 10: otwartych plików 14
+minuta 100: otwartych plików 104
+minuta 1000: otwartych plików 1004
+Traceback (most recent call last):
+  File "~/solutions/L10/task2_monitor.py", line 92, in <module>
+  File "~/solutions/L10/task2_monitor.py", line 79, in main
+  File "~/solutions/L10/task2_monitor.py", line 33, in cycle_w4
+OSError: [Errno 24] Too many open files: 'data/monitor.log'
+
+--- krok 2: tryb wolny, liczba deskryptorów co 2 s (ls /proc/PID/fd | wc -l)
+  po 0 s  otwartych: 27
+  po 2 s  otwartych: 126
+  po 4 s  otwartych: 225
+  po 6 s  otwartych: 323
+  po 8 s  otwartych: 422
+
+--- krok 3a: tylko with, w raporcie nadal obiekt wyjątku
+otwartych plików 4; wpisów w raporcie: 10080; pamięć: 24.6 MB
+
+--- krok 3b: with + tekst komunikatu (python3 task2_monitor.py)
+minuta 1: otwartych plików 4
+minuta 10: otwartych plików 4
+minuta 100: otwartych plików 4
+minuta 1000: otwartych plików 4
+minuta 10000: otwartych plików 4
+tydzień przepracowany; wpisów w raporcie: 10080; pamięć: 1.7 MB
+
+--- zadanie dodatkowe: listing(func, path, 1000)
+cycle_w4 {'files': (4, 1004), 'memory': (0, 133757132)}
+cycle {'files': (4, 4), 'memory': (0, 178713)}

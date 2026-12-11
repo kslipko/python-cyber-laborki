@@ -1,0 +1,3 @@
+1a010a2 poprawka: token z A34_TOKEN zamiast w kodzie (zielony)
+5f3bff3 test: token ze zmiennej środowiskowej (czerwony)
+c23399f stan przekazany do przeglądu

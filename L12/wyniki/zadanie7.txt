@@ -1,0 +1,3 @@
+tak: 203.0.113.77 zalogował się na konto backup 2026-11-12 02:47:44 po 14 nieudanych próbach i skanowaniu 150 portów
+oś czasu: 16 zdarzeń; otwarte porty: [['192.168.10.20', 22], ['192.168.10.20', 80], ['192.168.10.20', 443], ['192.168.10.20', 3306]]; odstępstwa: 6
+zapisano w katalogu reports/: report.csv, report.html, report.json, report.md

@@ -1,0 +1,26 @@
+test_extra_not_numbers (test_l07.Task2.test_extra_not_numbers) ... ok
+test_main_eof (test_l07.Task2.test_main_eof) ... ok
+test_main_session (test_l07.Task2.test_main_session) ... ok
+test_table (test_l07.Task2.test_table) ... ok
+test_broken_lines (test_l07.Task3.test_broken_lines) ... ok
+test_example (test_l07.Task3.test_example) ... ok
+test_variants (test_l07.Task3.test_variants) ... ok
+test_empty_file (test_l07.Task4.test_empty_file) ... ok
+test_report (test_l07.Task4.test_report) ... ok
+test_behaviour (test_l07.Task4b.test_behaviour) ... ok
+test_style (test_l07.Task4b.test_style) ... ok
+test_invalid (test_l07.Task5.test_invalid) ... ok
+test_roundtrip (test_l07.Task5.test_roundtrip) ... ok
+test_special (test_l07.Task5.test_special) ... ok
+test_table (test_l07.Task5.test_table) ... ok
+test_from_prefix (test_l07.Task6.test_from_prefix) ... ok
+test_invalid (test_l07.Task6.test_invalid) ... ok
+test_table (test_l07.Task6.test_table) ... ok
+test_binary_and_blank (test_l07.Task7.test_binary_and_blank) ... ok
+test_file_hash (test_l07.Task7.test_file_hash) ... ok
+test_list (test_l07.Task7.test_list) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.036s
+
+OK

@@ -1,0 +1,42 @@
+$ python3 -m unittest -v test_from_ai.py
+test_create_accepted (test_from_ai.TestEvents.test_create_accepted) ... ok
+test_description_format (test_from_ai.TestEvents.test_description_format) ... ok
+test_description_returns_string (test_from_ai.TestEvents.test_description_returns_string) ... ok
+test_event_creation (test_from_ai.TestEvents.test_event_creation) ... ok
+test_failed_login_weight (test_from_ai.TestEvents.test_failed_login_weight) ... ok
+test_from_file (test_from_ai.TestEvents.test_from_file) ... ERROR
+test_invalid_user_weight (test_from_ai.TestEvents.test_invalid_user_weight) ... FAIL
+test_timestamp_readonly (test_from_ai.TestEvents.test_timestamp_readonly) ... ok
+
+======================================================================
+ERROR: test_from_file (test_from_ai.TestEvents.test_from_file)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_from_ai.py", line 36, in test_from_file
+    found = list(events.from_file("/home/sluchacz/A3.4_L9/data/auth_l9.log"))
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/events.py", line 159, in from_file
+    for entry in log.entries(path):
+                 ~~~~~~~~~~~^^^^^^
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/log.py", line 80, in entries
+    yield from entries_from(read(path))
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/log.py", line 72, in entries_from
+    for line in lines:
+                ^^^^^
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/log.py", line 58, in read
+    with open(path, encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/sluchacz/A3.4_L9/data/auth_l9.log'
+
+======================================================================
+FAIL: test_invalid_user_weight (test_from_ai.TestEvents.test_invalid_user_weight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_from_ai.py", line 23, in test_invalid_user_weight
+    self.assertEqual(events.InvalidUserLogin.WEIGHT, 4)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 5 != 4
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.001s
+
+FAILED (failures=1, errors=1)

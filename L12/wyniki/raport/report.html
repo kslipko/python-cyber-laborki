@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pl"><head><meta charset="utf-8">
+<title>Raport incydentu – tydzień 9–15 listopada 2026</title>
+<style>body{font-family:sans-serif;max-width:60rem;margin:2rem auto;line-height:1.4}
+table{border-collapse:collapse;width:100%}td,th{border:1px solid #ccc;padding:.25rem .5rem;text-align:left}
+th{background:#eee}</style></head><body>
+<h1>Czy doszło do incydentu?</h1>
+<p><strong>tak: 203.0.113.77 zalogował się na konto backup 2026-11-12 02:47:44 po 14 nieudanych próbach i skanowaniu 150 portów</strong></p>
+<p>Otwarte porty widoczne dla atakującego: 192.168.10.20:22, 192.168.10.20:80, 192.168.10.20:443, 192.168.10.20:3306. Odstępstwa od polityki uprawnień: 6.</p>
+<h2>Oś czasu (16 zdarzeń)</h2>
+<table><tr><th>czas lokalny</th><th>źródło</th><th>opis</th></tr>
+<tr><td>2026-11-12 01:58:02</td><td>zapora</td><td>skanowanie: 150 portów w 51 s</td></tr>
+<tr><td>2026-11-12 02:31:05</td><td>auth</td><td>nieudane logowanie: root</td></tr>
+<tr><td>2026-11-12 02:32:25</td><td>auth</td><td>nieudane logowanie: admin</td></tr>
+<tr><td>2026-11-12 02:33:24</td><td>auth</td><td>nieudane logowanie: root</td></tr>
+<tr><td>2026-11-12 02:34:15</td><td>auth</td><td>nieudane logowanie: admin</td></tr>
+<tr><td>2026-11-12 02:35:44</td><td>auth</td><td>nieistniejace konto: &lt;script&gt;alert(1)&lt;/script&gt;</td></tr>
+<tr><td>2026-11-12 02:36:31</td><td>auth</td><td>nieudane logowanie: backup</td></tr>
+<tr><td>2026-11-12 02:37:58</td><td>auth</td><td>nieudane logowanie: root</td></tr>
+<tr><td>2026-11-12 02:39:01</td><td>auth</td><td>nieudane logowanie: admin</td></tr>
+<tr><td>2026-11-12 02:40:01</td><td>auth</td><td>nieudane logowanie: backup</td></tr>
+<tr><td>2026-11-12 02:41:06</td><td>auth</td><td>nieistniejace konto: &lt;script&gt;alert(1)&lt;/script&gt;</td></tr>
+<tr><td>2026-11-12 02:42:18</td><td>auth</td><td>nieudane logowanie: root</td></tr>
+<tr><td>2026-11-12 02:43:09</td><td>auth</td><td>nieudane logowanie: admin</td></tr>
+<tr><td>2026-11-12 02:44:22</td><td>auth</td><td>nieudane logowanie: backup</td></tr>
+<tr><td>2026-11-12 02:45:41</td><td>auth</td><td>nieudane logowanie: backup</td></tr>
+<tr><td>2026-11-12 02:47:44</td><td>auth</td><td>udane logowanie: backup</td></tr>
+</table></body></html>

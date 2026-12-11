@@ -1,0 +1,8 @@
+adresów na liście: 10000
+2.166.25.214: liniowo tak, porównań: 10000; binarnie tak, porównań: 12
+10.0.0.7: liniowo nie, porównań: 10000; binarnie nie, porównań: 14
+
+$ python3 task6_search.py data/blocklist.txt 10.0.0.1 192.0.2.1
+adresów na liście: 10000
+10.0.0.1: liniowo nie, porównań: 10000; binarnie nie, porównań: 14
+192.0.2.1: liniowo nie, porównań: 10000; binarnie nie, porównań: 14

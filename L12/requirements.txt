@@ -1,0 +1,4 @@
+pandas>=2.2
+matplotlib>=3.8
+requests>=2.31
+scapy>=2.5        # opcjonalnie; bez niej działa pcap_reader

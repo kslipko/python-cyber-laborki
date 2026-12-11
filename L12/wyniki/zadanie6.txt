@@ -1,0 +1,31 @@
+Odstępstwa od polityki: 6
+  config/.env                      0o640    sekret czytelny dla innych
+  projects/3a/results.csv          0o666    zapis dla innych
+  scripts/backup.key               0o644    sekret czytelny dla innych
+  scripts/backup.sh                0o777    zapis dla innych
+  scripts/help                     0o4755   bit SUID
+  shared                           0o777    zapis dla innych
+Plan zmian (nic nie zmieniono; wykonanie: python3 task6_audit.py fix):
+  config/.env                      0o640 -> 0o600
+  projects/3a/results.csv          0o666 -> 0o664
+  scripts/backup.key               0o644 -> 0o600
+  scripts/backup.sh                0o777 -> 0o775
+  scripts/help                     0o4755 -> 0o755
+  shared                           0o777 -> 0o775
+
+$ python3 task6_audit.py fix
+Odstępstwa od polityki: 6
+  config/.env                      0o640    sekret czytelny dla innych
+  projects/3a/results.csv          0o666    zapis dla innych
+  scripts/backup.key               0o644    sekret czytelny dla innych
+  scripts/backup.sh                0o777    zapis dla innych
+  scripts/help                     0o4755   bit SUID
+  shared                           0o777    zapis dla innych
+Plan zmian (WYKONANO):
+  config/.env                      0o640 -> 0o600
+  projects/3a/results.csv          0o666 -> 0o664
+  scripts/backup.key               0o644 -> 0o600
+  scripts/backup.sh                0o777 -> 0o775
+  scripts/help                     0o4755 -> 0o755
+  shared                           0o777 -> 0o775
+Odstępstwa po zmianach: 0

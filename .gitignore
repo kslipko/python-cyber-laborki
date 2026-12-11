@@ -1,0 +1,15 @@
+# środowiska i pamięć podręczna Pythona
+.venv/
+.venv2/
+__pycache__/
+*.pyc
+.checker_attempts.json
+
+# pliki tworzone przez programy (odtwarzane przez prepare*.py / uruchom_wszystko.sh)
+L07/.venv/
+L07/.venv2/
+L08/tree/
+L09/big.log
+L10/data/restricted.log
+L12/lab/
+L12/reports/

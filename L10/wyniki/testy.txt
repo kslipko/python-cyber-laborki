@@ -1,0 +1,16 @@
+test_failures (test_l10.Services.test_failures) ... ok
+test_fetch (test_l10.Services.test_fetch) ... ok
+test_fetch_limited (test_l10.Services.test_fetch_limited) ... ok
+test_parallel_faster (test_l10.Services.test_parallel_faster) ... ok
+test_semaphore (test_l10.Services.test_semaphore) ... ok
+test_append_and_save_new (test_l10.Task1.test_append_and_save_new) ... ok
+test_encoding (test_l10.Task1.test_encoding) ... ok
+test_read_back (test_l10.Task1.test_read_back) ... ok
+test_reencode (test_l10.Task1.test_reencode) ... ok
+test_listing (test_l10.Task2.test_listing) ... ok
+test_no_leak (test_l10.Task2.test_no_leak) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.339s
+
+OK

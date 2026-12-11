@@ -1,0 +1,40 @@
+1 {'time': 'Sep  9 21:40:11', 'host': 'srv', 'pid': 2190, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 40000}
+2 {'time': 'Sep  9 21:40:15', 'host': 'srv', 'pid': 2193, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 47919}
+3 {'time': 'Sep  9 21:41:02', 'host': 'srv', 'pid': 2196, 'result': 'Failed', 'method': 'password', 'user': 'test', 'invalid_user': True, 'address': '198.51.100.23', 'port': 55838}
+4 {'time': 'Sep  9 21:41:09', 'host': 'srv', 'pid': 2199, 'result': 'Failed', 'method': 'password', 'user': 'oracle', 'invalid_user': True, 'address': '198.51.100.23', 'port': 63757}
+5 {'time': 'Sep  9 21:50:30', 'host': 'srv', 'pid': 2202, 'result': 'Failed', 'method': 'password', 'user': 'sekretariat', 'invalid_user': False, 'address': '10.0.0.31', 'port': 46676}
+6 {'time': 'Sep  9 21:55:12', 'host': 'srv', 'pid': 2205, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 54595}
+7 {'time': 'Sep  9 21:56:40', 'host': 'srv', 'pid': 2208, 'result': 'Failed', 'method': 'password', 'user': 'guest', 'invalid_user': True, 'address': '203.0.113.77', 'port': 62514}
+8 {'time': 'Sep  9 21:57:50', 'host': 'srv', 'pid': 2211, 'result': 'Failed', 'method': 'password', 'user': 'nauczyciel07', 'invalid_user': False, 'address': '10.0.0.23', 'port': 45433}
+9 None
+10 {'time': 'Sep  9 21:58:02', 'host': 'srv', 'pid': 2214, 'result': 'Accepted', 'method': 'password', 'user': 'nauczyciel07', 'invalid_user': False, 'address': '10.0.0.23', 'port': 53352}
+11 {'time': 'Sep  9 22:05:44', 'host': 'srv', 'pid': 2217, 'result': 'Failed', 'method': 'password', 'user': 'backup', 'invalid_user': False, 'address': '10.0.0.12', 'port': 61271}
+12 {'time': 'Sep  9 22:14:05', 'host': 'srv', 'pid': 2220, 'result': 'Accepted', 'method': 'publickey', 'user': 'backup', 'invalid_user': False, 'address': '10.0.0.12', 'port': 44190}
+13 {'time': 'Sep  9 22:30:01', 'host': 'srv', 'pid': 2223, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 52109}
+14 {'time': 'Sep  9 22:32:04', 'host': 'srv', 'pid': 2226, 'result': 'Accepted', 'method': 'password', 'user': 'sekretariat', 'invalid_user': False, 'address': '10.0.0.31', 'port': 60028}
+15 {'time': 'Sep  9 23:10:15', 'host': 'srv', 'pid': 2229, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 42947}
+16 {'time': 'Sep  9 23:10:19', 'host': 'srv', 'pid': 2232, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 50866}
+17 {'time': 'Sep  9 23:41:00', 'host': 'srv', 'pid': 2235, 'result': 'Failed', 'method': 'password', 'user': 'test', 'invalid_user': True, 'address': '198.51.100.23', 'port': 58785}
+18 {'time': 'Sep 10 00:02:31', 'host': 'srv', 'pid': 2238, 'result': 'Failed', 'method': 'password', 'user': 'guest', 'invalid_user': True, 'address': '203.0.113.77', 'port': 41704}
+19 {'time': 'Sep 10 00:15:12', 'host': 'srv', 'pid': 2241, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 49623}
+20 {'time': 'Sep 10 00:15:16', 'host': 'srv', 'pid': 2244, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 57542}
+21 {'time': 'Sep 10 00:47:33', 'host': 'srv', 'pid': 2247, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 40461}
+22 None
+23 {'time': 'Sep 10 01:02:09', 'host': 'srv', 'pid': 2250, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 48380}
+24 {'time': 'Sep 10 01:15:40', 'host': 'srv', 'pid': 2253, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 56299}
+25 {'time': 'Sep 10 01:18:22', 'host': 'srv', 'pid': 2256, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 64218}
+26 {'time': 'Sep 10 01:20:56', 'host': 'srv', 'pid': 2259, 'result': 'Accepted', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 47137}
+27 {'time': 'Sep 10 03:12:12', 'host': 'srv', 'pid': 2262, 'result': 'Failed', 'method': 'password', 'user': 'oracle', 'invalid_user': True, 'address': '198.51.100.23', 'port': 55056}
+28 {'time': 'Sep 10 05:30:00', 'host': 'srv', 'pid': 2265, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 62975}
+29 {'time': 'Sep 10 07:41:30', 'host': 'srv', 'pid': 2268, 'result': 'Accepted', 'method': 'password', 'user': 'nauczyciel07', 'invalid_user': False, 'address': '10.0.0.23', 'port': 45894}
+30 {'time': 'Sep 10 07:55:09', 'host': 'srv', 'pid': 2271, 'result': 'Accepted', 'method': 'password', 'user': 'nauczyciel07', 'invalid_user': False, 'address': '10.0.0.23', 'port': 53813}
+31 None
+32 {'time': 'Sep 10 08:02:44', 'host': 'srv', 'pid': 2274, 'result': 'Accepted', 'method': 'publickey', 'user': 'backup', 'invalid_user': False, 'address': '10.0.0.12', 'port': 61732}
+33 {'time': 'Sep 10 08:10:03', 'host': 'srv', 'pid': 2277, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '10.0.0.55', 'port': 44651}
+34 {'time': 'Sep 10 08:14:25', 'host': 'srv', 'pid': 2280, 'result': 'Accepted', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '10.0.0.55', 'port': 52570}
+35 {'time': 'Sep 10 09:03:47', 'host': 'srv', 'pid': 2283, 'result': 'Accepted', 'method': 'password', 'user': 'sekretariat', 'invalid_user': False, 'address': '10.0.0.31', 'port': 60489}
+36 {'time': 'Sep 10 09:20:18', 'host': 'srv', 'pid': 2286, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 43408}
+37 {'time': 'Sep 10 10:31:02', 'host': 'srv', 'pid': 2289, 'result': 'Accepted', 'method': 'password', 'user': 'backup', 'invalid_user': False, 'address': '10.0.0.12', 'port': 51327}
+38 {'time': 'Sep 10 11:05:55', 'host': 'srv', 'pid': 2292, 'result': 'Failed', 'method': 'password', 'user': 'admin', 'invalid_user': False, 'address': '203.0.113.77', 'port': 59246}
+39 {'time': 'Sep 10 11:40:41', 'host': 'srv', 'pid': 2295, 'result': 'Failed', 'method': 'password', 'user': 'root', 'invalid_user': False, 'address': '198.51.100.23', 'port': 42165}
+40 {'time': 'Sep 10 12:00:00', 'host': 'srv', 'pid': 2298, 'result': 'Accepted', 'method': 'password', 'user': 'nauczyciel07', 'invalid_user': False, 'address': '10.0.0.23', 'port': 50084}

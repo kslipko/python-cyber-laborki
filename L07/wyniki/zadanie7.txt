@@ -1,0 +1,22 @@
+$ python3 task7_hash.py data/SHA256SUMS
+OK  packages/tabulate-0.10.0-py3-none-any.whl
+OK  data/report_reference.txt
+NIEZGODNY  data/report_modified.txt
+OK  data/config_backup.txt
+BRAK PLIKU  data/missing_file.txt
+BŁĘDNY WPIS  wiersz 6
+
+$ sha256sum -c data/SHA256SUMS   (porównanie z narzędziem systemowym)
+packages/tabulate-0.10.0-py3-none-any.whl: OK
+data/report_reference.txt: OK
+data/report_modified.txt: FAILED
+data/config_backup.txt: OK
+sha256sum: data/missing_file.txt: No such file or directory
+data/missing_file.txt: FAILED open or read
+sha256sum: WARNING: 1 line is improperly formatted
+sha256sum: WARNING: 1 computed checksum did NOT match
+sha256sum: WARNING: 1 listed file could not be read
+
+$ python3 task7_hash.py data/SHA256SUMS_binary   (zadanie dodatkowe)
+OK  data/report_reference.txt
+OK  data/config_backup.txt

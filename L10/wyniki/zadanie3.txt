@@ -1,0 +1,6 @@
+po kolei:   4.03 s, odpowiedzi: 20
+równolegle: 0.21 s, odpowiedzi: 20
+adresy z dziennika na listach:
+  198.51.100.23: 4 z 20 (lista-03, lista-08, lista-14, lista-20)
+  203.0.113.77: 7 z 20 (lista-02, lista-05, lista-07, lista-11, lista-13, lista-17, lista-19)
+fetch_limited na usłudze 2 MB: ValueError: odpowiedź większa niż 65536 bajtów

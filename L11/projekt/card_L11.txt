@@ -1,0 +1,83 @@
+KARTA L11 — przegląd bezpieczeństwa reports.py
+(numery wierszy z pliku data/reports_for_review.py)
+
+A. Konstrukcje wykonujące kod (eval, exec, pickle)
+   1) wiersz 28: load_settings wczytuje plik ustawień przez eval(text).
+      Skutek: każdy, kto może zmienić data/settings.txt, wykona dowolny kod
+      z uprawnieniami programu (np. __import__("os").system(...)).
+   2) wiersze 10, 89 (i 81): save_memory/load_memory używają pickle.
+      Skutek: podmieniony plik data/memory.pkl wykonuje kod przy
+      pickle.load (metoda __reduce__), zanim program cokolwiek sprawdzi.
+
+B. Przechowywanie sekretów
+   wiersz 20 (użycie: 33): token API szkolnego serwera wpisany na stałe w kodzie.
+   Skutek: token zna każdy, kto widzi kod albo repozytorium (także całą
+   historię git), nie da się go zmienić bez zmiany kodu, trafia do kopii
+   i na GitHub.
+
+C. Walidacja danych wejściowych
+   wiersz 44: alarm_threshold zwraca int(text) bez sprawdzenia zakresu.
+   Skutek: "suspicious 1000000" po cichu wyłącza alarm (brak podejrzanych),
+   a próg 0 albo ujemny oznacza jako podejrzane wszystkie adresy; int()
+   przyjmuje też "+5", " 7 ", "1_000" i cyfry innych alfabetów.
+
+D. Walidacja ścieżek
+   wiersz 39: report_path skleja nazwę z katalogiem os.path.join bez
+   sprawdzenia. Skutek: "show ../data/settings.txt" pokazuje plik spoza
+   katalogu raportów (path traversal); nazwa bezwzględna (/etc/passwd)
+   całkowicie zastępuje katalog; dowiązanie w reports/ prowadzi gdziekolwiek.
+
+E. Zgłoszenie bandit uznane za fałszywy alarm
+   B311 (random w funkcji sample): generator pseudolosowy wybiera 3 wpisy do
+   ręcznego przejrzenia; nie powstaje z tego hasło, token ani klucz, więc
+   przewidywalność nie szkodzi (a ziarno daje powtarzalną próbkę).
+   Oznaczenie: # nosec B311 # próbka do przeglądu, nie kryptografia
+   Dwa kolejne oznaczenia z uzasadnieniem:
+   - B105 przy TOKEN_VAR = "A34_TOKEN": to nazwa zmiennej środowiskowej,
+     a nie wartość tokenu (bandit zgaduje po nazwie zmiennej "TOKEN").
+   - B310 przy urlopen: schemat adresu jest sprawdzany tuż przed wywołaniem
+     (tylko http/https), więc file:// i schematy własne są odrzucane.
+
+F. Ocena testów z test_from_ai.py (6 przechodzi, 2 zawodzą)
+   test_event_creation             za słaby  - assertIsNotNone po konstruktorze
+                                              nie może zawieść; nic nie sprawdza
+   test_description_returns_string za słaby  - sprawdza tylko typ str, nie treść
+   test_failed_login_weight        dobry     - konkretna wartość z dokumentacji (3)
+   test_invalid_user_weight        błędny    - oczekuje wagi 4, a docstring i kod
+                                              mówią 5; narzędzie "uśredniło" 3 i 5
+                                              albo zgadło (halucynacja); rację ma kod
+   test_create_accepted            za słaby  - isinstance(LoginEvent) przejdzie
+                                              także dla FailedLogin; powinno być
+                                              type(e) is AcceptedLogin
+   test_timestamp_readonly         za słaby  - assertRaises(Exception) przyjmie
+                                              każdy błąd, nawet literówkę w teście;
+                                              dokumentacja mówi AttributeError
+   test_from_file                  zależny od środowiska - ścieżka bezwzględna
+                                              /home/sluchacz/... istnieje tylko na
+                                              maszynie wirtualnej
+   test_description_format         dobry     - pełny oczekiwany tekst z docstringu
+
+   Symulacja sprawdzarki (tools/mutacje_events.py, 5 błędów + 1 dodatkowy):
+   test_events.py wykrywa 6/6, test_from_ai.py (testy przechodzące) 4/5 -
+   nie wykrywa błędnego porównania __lt__ (ani listy zamiast generatora).
+
+   Przegląd data/reports_for_review.py narzędziem AI:
+   Całe rozwiązanie przygotowano z pomocą asystenta AI (Claude), więc
+   przegląd "ręczny" i "AI" nie są tu niezależne. Narzędzie wskazało
+   wszystkie pięć problemów z sekcji A-D. Dodatkowo zwróciło uwagę na
+   urlopen bez kontroli schematu (to samo co B310) i na to, że token
+   zostaje w historii git. Niczego nie przeoczyło w porównaniu z bandit,
+   ale - jak każde AI - bez uruchomienia nie potwierdza skutków; skutki
+   sprawdzono testami (test_reports.py).
+
+G. Porównanie metod (ręcznie / bandit / AI)
+   eval w load_settings          T T T
+   pickle w pamięci              T T T
+   token w kodzie                T T T
+   brak walidacji progu          T N T
+   przejście ścieżki report_path T N T
+   Wniosek: bandit widzi znane, niebezpieczne konstrukcje (eval, pickle,
+   urlopen, "hasło" po nazwie zmiennej), ale nie rozumie znaczenia danych,
+   więc nie wykrywa błędów logiki - braku walidacji zakresu i ścieżki.
+   Przegląd ręczny i AI widzą też te błędy, za to łatwo coś pominąć albo
+   (AI) zmyślić, dlatego każde znalezisko potwierdza się testem.

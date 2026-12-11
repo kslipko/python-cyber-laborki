@@ -1,0 +1,9 @@
+$ python3 -m unittest -v test_reports.py   (po poprawce report_path)
+test_absolute_rejected (test_reports.ReportPathTest.test_absolute_rejected) ... ok
+test_symlink_outside_rejected (test_reports.ReportPathTest.test_symlink_outside_rejected) ... ok
+test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.001s
+
+OK

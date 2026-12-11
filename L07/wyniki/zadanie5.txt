@@ -1,0 +1,16 @@
+to_symbolic 755 -> rwxr-xr-x
+to_symbolic 640 -> rw-r-----
+to_symbolic 421 -> r---w---x
+to_octal rwxr-xr-x -> 755
+to_octal rw-r----- -> 640
+to_symbolic_special 4755 -> rwsr-xr-x
+to_symbolic_special 2750 -> rwxr-s---
+to_symbolic_special 1777 -> rwxrwxrwt
+to_symbolic_special 4644 -> rwSr--r--
+ValueError: niepoprawny zapis ósemkowy: '799'
+ValueError: niepoprawny zapis ósemkowy: '75'
+ValueError: niepoprawny zapis ósemkowy: '7555'
+ValueError: niepoprawny zapis ósemkowy: 'abc'
+ValueError: niepoprawny znak 'w' w 'wrxr-xr-x'
+ValueError: niepoprawny znak 'R' w 'RWXR-XR-X'
+ValueError: niepoprawny zapis ósemkowy: '٧٥٥'

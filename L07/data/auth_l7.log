@@ -1,0 +1,40 @@
+Sep  9 21:40:11 srv sshd[2190]: Failed password for root from 198.51.100.23 port 40000 ssh2
+Sep  9 21:40:15 srv sshd[2193]: Failed password for root from 198.51.100.23 port 47919 ssh2
+Sep  9 21:41:02 srv sshd[2196]: Failed password for invalid user test from 198.51.100.23 port 55838 ssh2
+Sep  9 21:41:09 srv sshd[2199]: Failed password for invalid user oracle from 198.51.100.23 port 63757 ssh2
+Sep  9 21:50:30 srv sshd[2202]: Failed password for sekretariat from 10.0.0.31 port 46676 ssh2
+Sep  9 21:55:12 srv sshd[2205]: Failed password for admin from 203.0.113.77 port 54595 ssh2
+Sep  9 21:56:40 srv sshd[2208]: Failed password for invalid user guest from 203.0.113.77 port 62514 ssh2
+Sep  9 21:57:50 srv sshd[2211]: Failed password for nauczyciel07 from 10.0.0.23 port 45433 ssh2
+Sep  9 21:57:59 srv sshd[2207]: Failed password for invalid user guest from
+Sep  9 21:58:02 srv sshd[2214]: Accepted password for nauczyciel07 from 10.0.0.23 port 53352 ssh2
+Sep  9 22:05:44 srv sshd[2217]: Failed password for backup from 10.0.0.12 port 61271 ssh2
+Sep  9 22:14:05 srv sshd[2220]: Accepted publickey for backup from 10.0.0.12 port 44190 ssh2: ED25519 SHA256:q3Nf0bQkZ1d8c2Lr5m0Xw7uYp9tHs4aJvK6eB1iO2gU
+Sep  9 22:30:01 srv sshd[2223]: Failed password for root from 198.51.100.23 port 52109 ssh2
+Sep  9 22:32:04 srv sshd[2226]: Accepted password for sekretariat from 10.0.0.31 port 60028 ssh2
+Sep  9 23:10:15 srv sshd[2229]: Failed password for admin from 203.0.113.77 port 42947 ssh2
+Sep  9 23:10:19 srv sshd[2232]: Failed password for admin from 203.0.113.77 port 50866 ssh2
+Sep  9 23:41:00 srv sshd[2235]: Failed password for invalid user test from 198.51.100.23 port 58785 ssh2
+Sep 10 00:02:31 srv sshd[2238]: Failed password for invalid user guest from 203.0.113.77 port 41704 ssh2
+Sep 10 00:15:12 srv sshd[2241]: Failed password for admin from 203.0.113.77 port 49623 ssh2
+Sep 10 00:15:16 srv sshd[2244]: Failed password for admin from 203.0.113.77 port 57542 ssh2
+Sep 10 00:47:33 srv sshd[2247]: Failed password for root from 198.51.100.23 port 40461 ssh2
+Sep 10 00:58:13 srv sshd[2235]: Failed password for root from 198.51.100.23 port ssh2
+Sep 10 01:02:09 srv sshd[2250]: Failed password for root from 198.51.100.23 port 48380 ssh2
+Sep 10 01:15:40 srv sshd[2253]: Failed password for admin from 203.0.113.77 port 56299 ssh2
+Sep 10 01:18:22 srv sshd[2256]: Failed password for admin from 203.0.113.77 port 64218 ssh2
+Sep 10 01:20:56 srv sshd[2259]: Accepted password for admin from 203.0.113.77 port 47137 ssh2
+Sep 10 03:12:12 srv sshd[2262]: Failed password for invalid user oracle from 198.51.100.23 port 55056 ssh2
+Sep 10 05:30:00 srv sshd[2265]: Failed password for root from 198.51.100.23 port 62975 ssh2
+Sep 10 07:41:30 srv sshd[2268]: Accepted password for nauczyciel07 from 10.0.0.23 port 45894 ssh2
+Sep 10 07:55:09 srv sshd[2271]: Accepted password for nauczyciel07 from 10.0.0.23 port 53813 ssh2
+Sep 10 07:59:1 srv sshd[22
+Sep 10 08:02:44 srv sshd[2274]: Accepted publickey for backup from 10.0.0.12 port 61732 ssh2: ED25519 SHA256:q3Nf0bQkZ1d8c2Lr5m0Xw7uYp9tHs4aJvK6eB1iO2gU
+Sep 10 08:10:03 srv sshd[2277]: Failed password for admin from 10.0.0.55 port 44651 ssh2
+Sep 10 08:14:25 srv sshd[2280]: Accepted password for admin from 10.0.0.55 port 52570 ssh2
+Sep 10 09:03:47 srv sshd[2283]: Accepted password for sekretariat from 10.0.0.31 port 60489 ssh2
+Sep 10 09:20:18 srv sshd[2286]: Failed password for root from 198.51.100.23 port 43408 ssh2
+Sep 10 10:31:02 srv sshd[2289]: Accepted password for backup from 10.0.0.12 port 51327 ssh2
+Sep 10 11:05:55 srv sshd[2292]: Failed password for admin from 203.0.113.77 port 59246 ssh2
+Sep 10 11:40:41 srv sshd[2295]: Failed password for root from 198.51.100.23 port 42165 ssh2
+Sep 10 12:00:00 srv sshd[2298]: Accepted password for nauczyciel07 from 10.0.0.23 port 50084 ssh2

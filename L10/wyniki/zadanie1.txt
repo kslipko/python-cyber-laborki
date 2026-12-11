@@ -1,0 +1,7 @@
+data/new_system.log: utf-8, wierszy: 3
+  2026-09-15 08:14:22 Nieudane logowanie: użytkownik łukasz z sekretariatu
+data/old_system.log: cp1250, wierszy: 3
+  2026-09-15 08:14:22 Nieudane logowanie: użytkownik łukasz z sekretariatu
+data/missing.log: brak pliku
+data/restricted.log: brak uprawnień
+data/archive: to katalog, nie plik

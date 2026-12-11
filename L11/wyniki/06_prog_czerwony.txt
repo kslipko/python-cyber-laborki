@@ -1,0 +1,33 @@
+$ python3 -m unittest -v test_reports.py   (testy progu przed poprawką)
+test_not_a_number (test_reports.AlarmThresholdTest.test_not_a_number) ... FAIL
+test_out_of_range (test_reports.AlarmThresholdTest.test_out_of_range) ... FAIL
+test_valid (test_reports.AlarmThresholdTest.test_valid) ... ok
+test_missing_variable (test_reports.HeadersTest.test_missing_variable) ... ok
+test_no_token_in_code (test_reports.HeadersTest.test_no_token_in_code) ... ok
+test_token_from_environment (test_reports.HeadersTest.test_token_from_environment) ... ok
+test_absolute_rejected (test_reports.ReportPathTest.test_absolute_rejected) ... ok
+test_symlink_outside_rejected (test_reports.ReportPathTest.test_symlink_outside_rejected) ... ok
+test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected) ... ok
+
+======================================================================
+FAIL: test_not_a_number (test_reports.AlarmThresholdTest.test_not_a_number)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 64, in test_not_a_number
+    with self.assertRaises(ValueError, msg=text):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised : +5
+
+======================================================================
+FAIL: test_out_of_range (test_reports.AlarmThresholdTest.test_out_of_range)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 59, in test_out_of_range
+    with self.assertRaises(ValueError, msg=text):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised : 0
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+FAILED (failures=2)

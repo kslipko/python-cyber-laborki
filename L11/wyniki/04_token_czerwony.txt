@@ -1,0 +1,44 @@
+$ python3 -m unittest -v test_reports.py   (testy headers przed poprawką)
+test_missing_variable (test_reports.HeadersTest.test_missing_variable) ... FAIL
+test_no_token_in_code (test_reports.HeadersTest.test_no_token_in_code) ... FAIL
+test_token_from_environment (test_reports.HeadersTest.test_token_from_environment) ... FAIL
+test_absolute_rejected (test_reports.ReportPathTest.test_absolute_rejected) ... ok
+test_symlink_outside_rejected (test_reports.ReportPathTest.test_symlink_outside_rejected) ... ok
+test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected) ... ok
+
+======================================================================
+FAIL: test_missing_variable (test_reports.HeadersTest.test_missing_variable)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 41, in test_missing_variable
+    with self.assertRaises(RuntimeError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: RuntimeError not raised
+
+======================================================================
+FAIL: test_no_token_in_code (test_reports.HeadersTest.test_no_token_in_code)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 46, in test_no_token_in_code
+    self.assertNotIn("a34-szkola", source)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'a34-szkola' unexpectedly found in '"""Raporty z dziennika: adresy podejrzane, podgląd raportów i wysyłka.\n\nRozbudowa modułów z L9 przygotowana przez kolegę z pracowni.\nPolecenia: (brak) | show NAZWA | suspicious PRÓG | send NAZWA\n"""\nimport os\nimport random\nimport sys\nimport urllib.request\nimport pickle\nfrom pathlib import Path\n\nimport analysis\nimport events\nimport log\n\nLOG_FILE = "data/auth_l11.log"\nREPORTS_DIR = "reports"\nMEMORY_FILE = "data/memory.pkl"\nSETTINGS_FILE = "data/settings.txt"\nAPI_TOKEN = "a34-szkola-DEMO-7f3c9e1b5a"\n\n\ndef load_settings(path=SETTINGS_FILE):\n    """Ustawienia programu (słownik) z pliku path."""\n    with open(path, encoding="utf-8") as file:\n        text = file.read()\n    # plik zawiera słownik, eval od razu daje gotowy obiekt\n    return eval(text)\n\n\ndef headers():\n    """Nagłówki HTTP do wysyłki raportu na szkolny serwer."""\n    return {"Authorization": "Bearer " + API_TOKEN,\n            "Content-Type": "text/plain; charset=utf-8"}\n\n\ndef report_path(name):\n    """Ścieżka pliku raportu o nazwie name wewnątrz katalogu raportów.\n\n    Ścieżka jest rozwijana (resolve: "..", dowiązania); nazwa, która\n    wychodzi poza katalog raportów albo jest bezwzględna, to ValueError.\n    """\n    base = Path(REPORTS_DIR).resolve()\n    target = (base / name).resolve()\n    if Path(name).is_absolute() or not target.is_relative_to(base):\n        raise ValueError(f"nazwa raportu wychodzi poza katalog raportów: {name}")\n    return target\n\n\ndef alarm_threshold(text):\n    """Próg alarmu (liczba nieudanych prób) z tekstu text."""\n    return int(text)\n\n\ndef suspicious(entries, threshold):\n    """Adresy spoza szkoły z co najmniej threshold nieudanymi próbami."""\n    condition = analysis.and_also(analysis.CRITERIA["failed"],\n                                  analysis.CRITERIA["external"])\n    index = analysis.address_index(analysis.filter_events(entries, condition))\n    return sorted(a for a, items in index.items() if len(items) >= threshold)\n\n\ndef build_report(entries, threshold):\n    """Wiersze raportu: podsumowanie i adresy podejrzane."""\n    summary = analysis.summarize(entries)\n    rows = [f"wpisów: {summary[\'entries\']}"]\n    for category, count in sorted(summary["categories"].items()):\n        rows.append(f"{category}: {count}")\n    rows.append(f"podejrzane (próg {threshold}):")\n    rows.extend("  " + a for a in suspicious(entries, threshold))\n    return rows\n\n\ndef save_report(name, rows):\n    """Zapisuje raport rows pod nazwą name w katalogu raportów."""\n    os.makedirs(REPORTS_DIR, exist_ok=True)\n    with open(report_path(name), "w", encoding="utf-8") as file:\n        file.write("\\n".join(rows) + "\\n")\n\n\ndef sample(entries, n, seed=None):\n    """Losowa próbka n wpisów do ręcznego przeglądu."""\n    return random.Random(seed).sample(list(entries), n)\n\n\ndef save_memory(addresses, path=MEMORY_FILE):\n    """Zapamiętuje listę adresów podejrzanych między uruchomieniami."""\n    with open(path, "wb") as file:\n        pickle.dump(list(addresses), file)\n\n\ndef load_memory(path=MEMORY_FILE):\n    """Lista adresów zapamiętanych w poprzednim uruchomieniu."""\n    if not os.path.exists(path):\n        return []\n    with open(path, "rb") as file:\n        return pickle.load(file)\n\n\ndef show(name):\n    """Treść zapisanego raportu name."""\n    with open(report_path(name), encoding="utf-8") as file:\n        return file.read()\n\n\ndef send(name, server):\n    """Wysyła raport name na serwer server; zwraca status HTTP."""\n    data = show(name).encode("utf-8")\n    request = urllib.request.Request(server, data=data, headers=headers())\n    with urllib.request.urlopen(request, timeout=5) as response:\n        return response.status\n\n\ndef main(args):\n    settings = load_settings()\n    entries = log.load_all(LOG_FILE)\n    if args[:1] == ["show"]:\n        print(show(args[1]), end="")\n    elif args[:1] == ["suspicious"]:\n        found = suspicious(entries, alarm_threshold(args[1]))\n        print("\\n".join(found) if found else "brak adresów podejrzanych")\n    elif args[:1] == ["send"]:\n        print("status:", send(args[1], settings["server"]))\n    else:\n        threshold = settings["threshold"]\n        rows = build_report(entries, threshold)\n        save_report("report.txt", rows)\n        known = load_memory()\n        new = [a for a in suspicious(entries, threshold) if a not in known]\n        save_memory(known + new)\n        print("\\n".join(rows))\n        print("nowe adresy podejrzane:", ", ".join(new) or "brak")\n        for event in map(events.create, sample(entries, 3, seed=1)):\n            print("do przeglądu:", event.description())\n\n\nif __name__ == "__main__":\n    main(sys.argv[1:])\n'
+
+======================================================================
+FAIL: test_token_from_environment (test_reports.HeadersTest.test_token_from_environment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 36, in test_token_from_environment
+    self.assertEqual(reports.headers()["Authorization"],
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                     "Bearer token-testowy")
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'Bearer a34-szkola-DEMO-7f3c9e1b5a' != 'Bearer token-testowy'
+- Bearer a34-szkola-DEMO-7f3c9e1b5a
++ Bearer token-testowy
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+FAILED (failures=3)

@@ -1,0 +1,22 @@
+$ python3 reports.py
+wpisów: 27
+nieistniejace konto: 4
+nieudane logowanie: 14
+udane logowanie: 9
+podejrzane (próg 3):
+  198.51.100.23
+  203.0.113.77
+nowe adresy podejrzane: 198.51.100.23, 203.0.113.77
+do przeglądu: Sep 12 08:42:05 198.51.100.23 InvalidUserLogin (waga 5) user=ubnt
+do przeglądu: Sep 12 11:52:16 203.0.113.77 FailedLogin (waga 3) user=admin
+do przeglądu: Sep 12 15:44:10 10.0.0.31 FailedLogin (waga 3) user=sekretariat
+
+$ python3 reports.py show ../data/settings.txt
+{"threshold": 3, "server": "http://127.0.0.1:8099/upload"}
+
+$ python3 reports.py suspicious 1000000
+brak adresów podejrzanych
+$ python3 reports.py suspicious -5
+198.51.100.23
+198.51.100.40
+203.0.113.77

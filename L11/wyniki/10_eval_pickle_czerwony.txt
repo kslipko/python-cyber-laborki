@@ -1,0 +1,50 @@
+$ python3 -m unittest -v test_reports.py   (testy eval/pickle przed poprawką)
+test_not_a_number (test_reports.AlarmThresholdTest.test_not_a_number) ... ok
+test_out_of_range (test_reports.AlarmThresholdTest.test_out_of_range) ... ok
+test_valid (test_reports.AlarmThresholdTest.test_valid) ... ok
+test_missing_variable (test_reports.HeadersTest.test_missing_variable) ... ok
+test_no_token_in_code (test_reports.HeadersTest.test_no_token_in_code) ... ok
+test_token_from_environment (test_reports.HeadersTest.test_token_from_environment) ... ok
+test_malicious_memory_not_executed (test_reports.NoCodeExecutionTest.test_malicious_memory_not_executed) ... /tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py:109: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpxz4xnkpg/WYKONANO' mode='w' encoding='UTF-8'>
+  reports.load_memory(path)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+FAIL
+test_memory_roundtrip (test_reports.NoCodeExecutionTest.test_memory_roundtrip) ... ERROR
+test_settings_json (test_reports.NoCodeExecutionTest.test_settings_json) ... ok
+test_settings_with_code_rejected (test_reports.NoCodeExecutionTest.test_settings_with_code_rejected) ... FAIL
+test_absolute_rejected (test_reports.ReportPathTest.test_absolute_rejected) ... ok
+test_symlink_outside_rejected (test_reports.ReportPathTest.test_symlink_outside_rejected) ... ok
+test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected) ... ok
+
+======================================================================
+ERROR: test_memory_roundtrip (test_reports.NoCodeExecutionTest.test_memory_roundtrip)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 99, in test_memory_roundtrip
+    self.assertIn("198.51.100.23", file.read())
+                                   ~~~~~~~~~^^
+  File "<frozen codecs>", line 325, in decode
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x80 in position 0: invalid start byte
+
+======================================================================
+FAIL: test_malicious_memory_not_executed (test_reports.NoCodeExecutionTest.test_malicious_memory_not_executed)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 108, in test_malicious_memory_not_executed
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_settings_with_code_rejected (test_reports.NoCodeExecutionTest.test_settings_with_code_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 86, in test_settings_with_code_rejected
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.004s
+
+FAILED (failures=2, errors=1)

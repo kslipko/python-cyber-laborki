@@ -1,0 +1,8 @@
+nieudane logowanie: 6
+nieistniejace konto: 4
+udane logowanie: 4
+nierozpoznane: 9
+różnice między łańcuchem a match:
+  Sep 15 09:00:01 srv CRON[2301]: (root) CMD (grep -c "Failed password" /var/log/auth.log >> /var/log/stats/failed.txt)
+  Sep 15 10:20:30 srv sshd[2404]: Failed password for admin from
+  Sep 15 10:21:02 srv sshd[2410]: Failed password for admin from 203.0.113.77 port 33x12 ssh2

@@ -1,0 +1,4 @@
+zapisano big.log
+plik big.log: 27.6 MB
+lista      szczyt pamięci:  100.68 MB, czas 1.48 s, wpisów 253125
+generator  szczyt pamięci:    0.14 MB, czas 1.15 s, wpisów 253125

@@ -1,0 +1,31 @@
+test_columns_and_order (test_l12.Task1.test_columns_and_order) ... ok
+test_dirty_firewall (test_l12.Task1.test_dirty_firewall) ... ok
+test_duplicates_own_example (test_l12.Task1.test_duplicates_own_example) ... ok
+test_timezone (test_l12.Task1.test_timezone) ... ok
+test_series (test_l12.Task2.test_series) ... ok
+test_summary (test_l12.Task2.test_summary) ... ok
+test_with_firewall (test_l12.Task2.test_with_firewall) ... ok
+test_incidents (test_l12.Task3.test_incidents) ... ok
+test_scans (test_l12.Task3.test_scans) ... ok
+test_sliding_vs_floor (test_l12.Task3.test_sliding_vs_floor) ... ok
+test_slow_scan (test_l12.Task3.test_slow_scan) ... ok
+test_heatmap (test_l12.Task4.test_heatmap) ... ok
+test_hourly (test_l12.Task4.test_hourly) ... ok
+test_save_map (test_l12.Task4.test_save_map) ... ok
+test_availability (test_l12.Task5.test_availability) ... ok
+test_local_only (test_l12.Task5.test_local_only) ... ok
+test_pcap (test_l12.Task5.test_pcap) ... ok
+test_reputation (test_l12.Task5.test_reputation) ... /usr/lib/python3.14/unittest/case.py:615: ResourceWarning: unclosed <socket.socket fd=6, family=2, type=1, proto=0, laddr=('127.0.0.1', 38853)>
+  result = method()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_audit (test_l12.Task6.test_audit) ... ok
+test_evaluate (test_l12.Task6.test_evaluate) ... ok
+test_fix (test_l12.Task6.test_fix) ... ok
+test_axis (test_l12.Task7.test_axis) ... ok
+test_formats (test_l12.Task7.test_formats) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 3.126s
+
+OK

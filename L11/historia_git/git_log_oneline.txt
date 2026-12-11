@@ -1,0 +1,12 @@
+d60e9b2 .gitignore i README
+6132ed4 testy events według dokumentacji, ocena testów AI (karta E, F, G)
+d93674c poprawka: JSON zamiast eval i pickle, nosec z uzasadnieniem, usunięty PyYAML (zielony)
+7231956 test: ustawienia i pamięć nie wykonują kodu (czerwony)
+a0be0b7 poprawka: próg alarmu 1–1000, błąd zamiast śladu wywołania (zielony)
+639b394 test: zakres progu alarmu (czerwony)
+1a010a2 poprawka: token z A34_TOKEN zamiast w kodzie (zielony)
+5f3bff3 test: token ze zmiennej środowiskowej (czerwony)
+504da8f poprawka: report_path nie wychodzi poza katalog raportów (zielony)
+8f7ee2e test: przejście ścieżki (czerwony)
+a225884 karta: przegląd ręczny
+c23399f stan przekazany do przeglądu

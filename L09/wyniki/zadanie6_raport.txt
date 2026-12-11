@@ -1,0 +1,23 @@
+$ python3 report.py data/auth_l9.log
+wpisów o logowaniu: 27
+nieudane logowanie: 14
+nieistniejace konto: 4
+udane logowanie: 9
+adresy spoza szkoły z nieudanymi próbami:
+  203.0.113.77: 10 (konta: admin, guest)
+  198.51.100.23: 4 (konta: oracle, root, test, ubnt)
+  198.51.100.40: 1 (konta: root)
+udane logowania spoza szkoły:
+  Sep 12 12:01:02 203.0.113.77 AcceptedLogin (waga 1) user=admin
+
+$ cat data/auth_l9.log | python3 report.py -
+wpisów o logowaniu: 27
+nieudane logowanie: 14
+nieistniejace konto: 4
+udane logowanie: 9
+adresy spoza szkoły z nieudanymi próbami:
+  203.0.113.77: 10 (konta: admin, guest)
+  198.51.100.23: 4 (konta: oracle, root, test, ubnt)
+  198.51.100.40: 1 (konta: root)
+udane logowania spoza szkoły:
+  Sep 12 12:01:02 203.0.113.77 AcceptedLogin (waga 1) user=admin

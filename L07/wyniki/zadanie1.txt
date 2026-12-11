@@ -1,0 +1,45 @@
+$ python3 -m venv .venv
+
+$ source .venv/bin/activate
+$ pip install --no-index --find-links packages tabulate
+Looking in links: packages
+Processing ./packages/tabulate-0.10.0-py3-none-any.whl
+Installing collected packages: tabulate
+Successfully installed tabulate-0.10.0
+
+$ pip freeze > requirements.txt
+$ cat requirements.txt
+tabulate==0.10.0
+
+$ python3 task1_table.py
+|   port | usługa   |
+|--------|----------|
+|     22 | ssh      |
+|     80 | http     |
+|    443 | https    |
+
+$ python3 -c import tabulate; print(tabulate.__file__)
+~/solutions/L07/.venv/lib/python3.14/site-packages/tabulate/__init__.py
+
+$ deactivate
+$ python3 task1_table.py
+Traceback (most recent call last):
+  File "~/solutions/L07/task1_table.py", line 7, in <module>
+    from tabulate import tabulate
+ModuleNotFoundError: No module named 'tabulate'
+
+$ python3 -m venv .venv2
+
+$ .venv2/bin/pip install --no-index --find-links packages -r requirements.txt
+Looking in links: packages
+Processing ./packages/tabulate-0.10.0-py3-none-any.whl (from -r requirements.txt (line 1))
+Installing collected packages: tabulate
+Successfully installed tabulate-0.10.0
+
+$ .venv2/bin/python task1_table.py
+|   port | usługa   |
+|--------|----------|
+|     22 | ssh      |
+|     80 | http     |
+|    443 | https    |
+

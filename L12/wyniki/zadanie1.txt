@@ -1,0 +1,9 @@
+auth.log: 33880 wierszy, powtórzonych 60, odrzuconych 20934, rozpoznanych wpisów 12886
+category
+nieistniejace konto    10353
+nieudane logowanie      2377
+udane logowanie          156
+firewall.csv: 28819 wierszy, po oczyszczeniu 28785
+okres: 2026-11-09 00:39:05 – 2026-11-15 22:10:25 (czas lokalny serwera)
+pierwszy wpis zapory z 203.0.113.77: 2026-11-12 01:58:02
+pierwszy wpis auth z 203.0.113.77:   2026-11-12 02:31:05

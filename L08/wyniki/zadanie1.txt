@@ -1,0 +1,23 @@
+ 1  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+ 2  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+ 3  W2: udane logowanie      poprawiony: udane logowanie             
+ 4  W2: inne                 poprawiony: inne                        
+ 5  W2: nieudane logowanie   poprawiony: nieistniejace konto         
+ 6  W2: nieudane logowanie   poprawiony: nieistniejace konto         
+ 7  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+ 8  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+ 9  W2: udane logowanie      poprawiony: udane logowanie             
+10  W2: inne                 poprawiony: inne                        
+11  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+12  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+13  W2: inne                 poprawiony: rozlaczenie przed logowaniem
+14  W2: nieudane logowanie   poprawiony: nieistniejace konto         
+15  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+16  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+17  W2: udane logowanie      poprawiony: udane logowanie             
+18  W2: inne                 poprawiony: inne                        
+19  W2: nieudane logowanie   poprawiony: nieudane logowanie          
+20  W2: udane logowanie      poprawiony: udane logowanie             
+21  W2: nieudane logowanie   poprawiony: nieistniejace konto         
+22  W2: nieistniejace konto  poprawiony: rozlaczenie przed logowaniem
+23  W2: inne                 poprawiony: inne                        

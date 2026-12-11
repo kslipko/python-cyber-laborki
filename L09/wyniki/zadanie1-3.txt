@@ -1,0 +1,16 @@
+>>> len(entries)
+27
+>>> len(filter_events(entries, and_also(failed, external)))
+15
+>>> dwa liczniki: [1, 2, 3] [1]
+>>> summarize(log.entries(...))
+{'entries': 27, 'categories': {'udane logowanie': 9, 'nieudane logowanie': 14, 'nieistniejace konto': 4}, 'addresses': 7}
+>>> related(entries, '203.0.113.77')
+(['10.0.0.55', '203.0.113.77'], ['admin', 'guest'])
+>>> related(entries, '198.51.100.23')
+(['198.51.100.23', '198.51.100.40'], ['oracle', 'root', 'test', 'ubnt'])
+>>> last_items(log.entries(...), 2)
+('Sep 12 15:44:10', 'nieudane logowanie', 'sekretariat', '10.0.0.31')
+('Sep 12 15:44:31', 'udane logowanie', 'sekretariat', '10.0.0.31')
+>>> layers(entries, '198.51.100.23')
+{'198.51.100.23': 0, '198.51.100.40': 1}

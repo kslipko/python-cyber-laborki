@@ -1,0 +1,8 @@
+# L7-L11 korzystają tylko z biblioteki standardowej (L7 zad. 1 instaluje tabulate z pliku .whl).
+# L12 i narzędzia z L11:
+pandas>=2.2
+matplotlib>=3.8
+requests>=2.31
+scapy>=2.5
+bandit>=1.7
+pip-audit>=2.7

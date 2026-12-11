@@ -1,0 +1,4 @@
+$ python3 reports.py show ../data/settings.txt
+błąd: nazwa raportu wychodzi poza katalog raportów: ../data/settings.txt
+$ python3 reports.py suspicious 1000000
+błąd: próg alarmu poza zakresem 1–1000: 1000000

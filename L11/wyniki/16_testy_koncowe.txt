@@ -1,0 +1,30 @@
+$ python3 -m unittest -v test_reports.py test_events.py
+test_not_a_number (test_reports.AlarmThresholdTest.test_not_a_number) ... ok
+test_out_of_range (test_reports.AlarmThresholdTest.test_out_of_range) ... ok
+test_valid (test_reports.AlarmThresholdTest.test_valid) ... ok
+test_missing_variable (test_reports.HeadersTest.test_missing_variable) ... ok
+test_no_token_in_code (test_reports.HeadersTest.test_no_token_in_code) ... ok
+test_token_from_environment (test_reports.HeadersTest.test_token_from_environment) ... ok
+test_malicious_memory_not_executed (test_reports.NoCodeExecutionTest.test_malicious_memory_not_executed) ... ok
+test_memory_roundtrip (test_reports.NoCodeExecutionTest.test_memory_roundtrip) ... ok
+test_settings_json (test_reports.NoCodeExecutionTest.test_settings_json) ... ok
+test_settings_with_code_rejected (test_reports.NoCodeExecutionTest.test_settings_with_code_rejected) ... ok
+test_absolute_rejected (test_reports.ReportPathTest.test_absolute_rejected) ... ok
+test_symlink_outside_rejected (test_reports.ReportPathTest.test_symlink_outside_rejected) ... ok
+test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected) ... ok
+test_mapping (test_events.Create.test_mapping) ... ok
+test_each_class (test_events.Description.test_each_class) ... ok
+test_event (test_events.Description.test_event) ... ok
+test_subclass_name_without_own_method (test_events.Description.test_subclass_name_without_own_method) ... ok
+test_read_only (test_events.Fields.test_read_only) ... ok
+test_values (test_events.Fields.test_values) ... ok
+test_generator (test_events.FromFile.test_generator) ... ok
+test_month_boundary (test_events.Ordering.test_month_boundary) ... ok
+test_single_digit_day (test_events.Ordering.test_single_digit_day) ... ok
+test_hierarchy (test_events.WeightsAndHierarchy.test_hierarchy) ... ok
+test_weights (test_events.WeightsAndHierarchy.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.005s
+
+OK

@@ -1,0 +1,9 @@
+usług: 24, czas: 1.00 s (limit 1.0 s), odpowiedziało poprawnie: 20
+  127.0.0.1:8121: brak odpowiedzi
+  127.0.0.1:8122: błąd HTTP 500
+  127.0.0.1:8123: zła odpowiedź
+  127.0.0.1:8124: niedostępna
+concurrently=None: 0.21 s, OK: 20
+concurrently=10: 0.41 s, OK: 20
+concurrently=5: 0.81 s, OK: 20
+concurrently=1: 4.03 s, OK: 20

@@ -1,0 +1,8 @@
+GRANICA: wszystkie zapytania tylko do usług na 127.0.0.1 tej maszyny.
+dostępność: {8080: True, 8765: True, 8022: False}
+nagłówek Server na 8080: SimpleHTTP/0.6 Python/3.14.4
+porty, które odpowiedziały 203.0.113.77 w zrzucie: [('192.168.10.20', 22), ('192.168.10.20', 80), ('192.168.10.20', 443), ('192.168.10.20', 3306)]
+czytnik: scapy
+reputacja: {'203.0.113.77': 'złośliwy', '198.51.100.23': 'podejrzany', '192.168.4.17': 'wewnętrzny', '198.51.100.40': 'brak danych', '192.0.2.10': 'brak danych', '203.0.113.20': 'brak danych', '198.51.100.47': 'brak danych'}
+czas: 10.0 s
+bez scapy: [('192.168.10.20', 22), ('192.168.10.20', 80), ('192.168.10.20', 443), ('192.168.10.20', 3306)] czytnik: pcap_reader

@@ -1,0 +1,62 @@
+utworzono katalog tree/
+$ ls -lR tree
+tree:
+total 24
+drwxrwxr-x 2 documents
+drwxrwxr-x 2 private
+drwxrwxr-x 2 public
+drwxrwxr-x 3 scripts
+drwxrwxrwx 2 shared
+drwxrwxrwt 2 tmp
+
+tree/documents:
+total 4
+-rw-r--r-- 1 report.txt
+lrwxrwxrwx 1 world_writable_link -> ../public/notes.txt
+
+tree/private:
+total 4
+-rw------- 1 secret.txt
+
+tree/public:
+total 8
+-rw-rw-rw- 1 notes.txt
+-rw-r--r-- 1 readme.md
+lrwxrwxrwx 1 secret_link -> ../private/secret.txt
+lrwxrwxrwx 1 up -> ..
+
+tree/scripts:
+total 12
+-rwxr-xr-x 1 check.sh
+drwxrwxr-x 3 deep
+-rwxrwxrwx 1 run.sh
+
+tree/scripts/deep:
+total 4
+drwxrwxr-x 3 a
+
+tree/scripts/deep/a:
+total 4
+drwxrwxr-x 2 b
+
+tree/scripts/deep/a/b:
+total 4
+-rw-rw--w- 1 config.ini
+
+tree/shared:
+total 4
+-rw-rw-r-- 1 lista.txt
+
+tree/tmp:
+total 0
+
+pliki '-' z 'w' na przedostatniej pozycji w ls -lR:
+3
+
+$ python3 task5_tree.py tree
+pliki zapisywalne dla wszystkich: 4
+  646 tree/documents/.grades_export.csv
+  666 tree/public/notes.txt
+  662 tree/scripts/deep/a/b/config.ini
+  777 tree/scripts/run.sh
+katalogi zapisywalne dla wszystkich bez bitu sticky: ['tree/shared']

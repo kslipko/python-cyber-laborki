@@ -1,0 +1,19 @@
+KARTA PRZEGLĄDU DOKUMENTACJI (zadanie 6, część druga, w parze)
+
+Oryginalnej karty z zadaniami A–D nie było, a przegląd w parze wymaga drugiej
+osoby. Poniżej sprawdzenie, które da się zrobić samemu: każde z typowych zadań
+wykonane wyłącznie na podstawie help(), bez otwierania plików .py.
+
+A. Utwórz zdarzenie nieudanego logowania i wypisz jego opis.
+   help(events.FailedLogin) -> argumenty (timestamp, address, user) opisane
+   w LoginEvent.__init__, przykład w docstringu modułu i metody description.  TAK
+B. Sprawdź, czy czas zdarzenia można zmienić.
+   help(events.Event) -> "Pola timestamp i address są tylko do odczytu",
+   przykład z AttributeError.                                                 TAK
+C. Policz udane logowania spoza szkoły z pliku.
+   help(analysis) -> CRITERIA, and_also, filter_events; help(log.entries).    TAK
+D. Ułóż zdarzenia z pliku chronologicznie.
+   help(events.Event.__lt__) i help(events.from_file).                       TAK
+
+Uwagi do poprawy po przeglądzie: dopisano w docstringu modułu events schemat
+hierarchii klas i wagi, bo z samych nazw klas nie wynikało, która ma jaką wagę.

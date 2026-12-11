@@ -1,0 +1,15 @@
+$ python3 -m unittest -v test_reports.py   (po poprawce alarm_threshold)
+test_not_a_number (test_reports.AlarmThresholdTest.test_not_a_number) ... ok
+test_out_of_range (test_reports.AlarmThresholdTest.test_out_of_range) ... ok
+test_valid (test_reports.AlarmThresholdTest.test_valid) ... ok
+test_missing_variable (test_reports.HeadersTest.test_missing_variable) ... ok
+test_no_token_in_code (test_reports.HeadersTest.test_no_token_in_code) ... ok
+test_token_from_environment (test_reports.HeadersTest.test_token_from_environment) ... ok
+test_absolute_rejected (test_reports.ReportPathTest.test_absolute_rejected) ... ok
+test_symlink_outside_rejected (test_reports.ReportPathTest.test_symlink_outside_rejected) ... ok
+test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.002s
+
+OK

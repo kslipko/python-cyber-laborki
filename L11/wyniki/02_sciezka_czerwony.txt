@@ -1,0 +1,16 @@
+$ python3 -m unittest -v test_reports.py   (przed poprawką report_path)
+test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected) ... FAIL
+
+======================================================================
+FAIL: test_traversal_rejected (test_reports.ReportPathTest.test_traversal_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/tmp/claude-1000/s/347129479343/scratchpad/A3.4_L11/test_reports.py", line 13, in test_traversal_rejected
+    with self.assertRaises(ValueError):
+         ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+FAILED (failures=1)

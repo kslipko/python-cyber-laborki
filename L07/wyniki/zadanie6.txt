@@ -1,0 +1,9 @@
+11111111.11111111.11111111.11000000
+prefix_length 255.255.255.0 -> 24
+prefix_length 255.255.255.192 -> 26
+prefix_length 0.0.0.0 -> 0
+mask_from_prefix 26 -> 255.255.255.192
+ValueError: oktet poza zakresem 0-255: 256
+ValueError: maska musi mieć cztery oktety: '255.255.255'
+ValueError: oktet nie jest liczbą: 'a'
+ValueError: maska nieciągła: 255.0.255.0

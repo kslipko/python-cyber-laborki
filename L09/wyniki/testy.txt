@@ -1,0 +1,30 @@
+test_counters (test_l09.Task1.test_counters) ... ok
+test_criteria_are_lambdas (test_l09.Task1.test_criteria_are_lambdas) ... ok
+test_filter (test_l09.Task1.test_filter) ... ok
+test_entries_from (test_l09.Task2.test_entries_from) ... ~/solutions/L09/tests/test_l09.py:51: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/auth_l9.log' mode='r' encoding='utf-8'>
+  rows = open(LOG, encoding="utf-8").read().splitlines()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+test_generators (test_l09.Task2.test_generators) ... ok
+test_summarize_generator (test_l09.Task2.test_summarize_generator) ... ok
+test_chain (test_l09.Task3.test_chain) ... ok
+test_index (test_l09.Task3.test_index) ... ok
+test_last_items (test_l09.Task3.test_last_items) ... ok
+test_no_recursion (test_l09.Task3.test_no_recursion) ... ok
+test_related (test_l09.Task3.test_related) ... ok
+test_classes (test_l09.Task4.test_classes) ... ok
+test_create (test_l09.Task4.test_create) ... ok
+test_sorting (test_l09.Task4.test_sorting) ... ok
+test_docstrings (test_l09.Task5.test_docstrings) ... ok
+test_doctest (test_l09.Task5.test_doctest) ... ok
+test_all (test_l09.Task6.test_all) ... ok
+test_report (test_l09.Task6.test_report) ... ok
+test_stdin (test_l09.Task6.test_stdin) ... ~/solutions/L09/tests/test_l09.py:158: ResourceWarning: unclosed file <_io.TextIOWrapper name='data/auth_l9.log' mode='r' encoding='utf-8'>
+  input=open(LOG, encoding="utf-8").read(),
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.131s
+
+OK

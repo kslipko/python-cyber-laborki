@@ -1,0 +1,7 @@
+błąd                                             test_events.py  test_from_ai.py
+1 waga FailedLogin 2 zamiast 3                   WYKRYTY         WYKRYTY
+2 description bez ' user='                       WYKRYTY         WYKRYTY
+3 timestamp z setterem (nie tylko do odczytu)    WYKRYTY         WYKRYTY
+4 create: nieistniejace konto -> FailedLogin     WYKRYTY         WYKRYTY
+5 __lt__ porównuje teksty czasu                  WYKRYTY         przeoczony
+6 from_file zwraca listę (dodatkowe)             WYKRYTY         przeoczony
