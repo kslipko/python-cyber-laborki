@@ -14,6 +14,8 @@ odpowiedziami na pytania „do przemyślenia”.
 | [L11](L11/) | przegląd bezpieczeństwa, TDD, bandit, pip-audit, testy od AI, git | 24 ✔ | 4 podatności poprawione test→poprawka w 12 commitach; bandit: *No issues* |
 | [L12](L12/) | analiza incydentu: pandas, korelacja, skany, wykresy, sieć, audyt, raport | 23 ✔ | **włamanie 203.0.113.77 na konto backup 2026-11-12 02:47:44** po skanie 150 portów |
 
+Jak przenieść rozwiązania na maszynę wirtualną: [CO_WGRAC_NA_MASZYNE.md](CO_WGRAC_NA_MASZYNE.md).
+
 ## Ważne: dane i „gotowe części” są odtworzone
 
 W folderze z zadaniami były tylko instrukcje `.docx`. Katalogów z maszyny
